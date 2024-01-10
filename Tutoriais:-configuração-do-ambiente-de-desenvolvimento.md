@@ -1,5 +1,3 @@
-# Configuração do ambiente de desenvolvimento
-
 Este guia tem por objetivo fornecer instruções de como configurar o ambiente de desenvolvimento para o projeto _Nanogram_. Apresentado as ferramentas utilizadas, os requisitos de sistema, os processos de obtenção e instalação, exemplos de utilização, entre outras coisas.
 
 ## Visual Studio Code
