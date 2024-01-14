@@ -135,7 +135,7 @@ Para utilizar o Prisma ORM no projeto é necessário satisfazer alguns [requisit
 - Acesse o diretório do projeto (Nest.js) e navegue até a pasta que contém `package.json` pelo prompt ou terminal;
 - Execute o seguinte comando para adicionar o prisma como dependência do projeto:
     ```
-    npm install prisma --save-dev
+    npm install prisma@3.9 --save-dev
     ```
 - Inicialize o Prisma com o comando abaixo, o resultado dessa operação são dois arquivos, .env (associado a configuração da conexão com banco de dados) e schema.prisma (modelo relacional a ser criado).
     ```
@@ -160,7 +160,7 @@ Para utilizar o Prisma ORM no projeto é necessário satisfazer alguns [requisit
 - Acesse o prompt de comando (no window) ou termanal (no ubuntu)
 - Execute o seguinte comando para instalar o Prisma ORM globalmente:
     ```
-    npm i -g @nestjs/cli
+    npm i -g @nestjs/cli@7.6
     ```
 ### Configuração
 - Crie um diretório para o projeto e navegue até ele pelo prompt ou terminal;
