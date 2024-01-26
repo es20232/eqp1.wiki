@@ -82,8 +82,8 @@ Node.js é um ambiente de execução de JavaScript no lado do servidor. Ele perm
 #### Ubuntu
 - Acesse o terminal e execute os seguintes comandos:
     ```bash
-    curl -fsSL https://deb.nodesource.com/setup_14.x | sudo -E bash -
-    sudo apt install -y nodejs
+    curl -fsSL https://deb.nodesource.com/setup_21.x | sudo -E bash - &&\
+    sudo apt-get install -y nodejs
     ```
 
 ## MySQL
